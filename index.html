@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js Functions and Events</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="box">
+        <form>
+        <h1>JS Calculator!</h1>
+            <p>Input numbers and press the calculate button. Press refresh to start again!</p>
+
+            Enter 1st Number: <input type="number" id="num1"> <br>
+            Enter 2nd Number: <input type="number" id="num2"><br>
+            <p id="answer">The answer is:</p>
+
+            <button type="button" class="btn btn-primary" onclick="plus ()"> Calculate for the Sum </button> <br>
+
+             Enter 3rd Number: <input type="number" id="num3"> <br>
+             Enter 4th Number: <input type="number" id="num4"> <br>
+            <p id="answer2">The answer is:</p>
+
+            <button type="button" class="btn btn-primary" onclick="minus ()"> Calculate for the Difference </button> <br>
+
+            Enter 5th Number: <input type="number" id="num5"> <br>
+            Enter 6th Number: <input type="number" id="num6"> <br>
+            <p id="answer3">The answer is:</p>
+
+            <button type="button" class="btn btn-primary" onclick="multiply ()"> Calculate for the Product </button> <br>
+
+            Enter 7th Number: <input type="number" id="num7"> <br>
+            Enter 8th Number: <input type="number" id="num8"> <br>
+            <p id="answer4">The answer is:</p>
+
+            <button type="button" class="btn btn-primary" onclick="divide ()"> Calculate for the Quotient </button> 
+
+            <button type="button" class="btn btn-warning" onclick="window.location.reload()"> Refresh </button>
+        </form>
+
+        <script>
+            function plus(){
+                var num1 = document.getElementById("num1").value;
+                var num2 = document.getElementById("num2").value;
+                var sum = Number(num1) + Number(num2);
+                document.getElementById('answer').innerHTML="The answer is " + sum;
+            }
+            
+            function minus(){
+                var num3 = document.getElementById("num3").value;
+                var num4 = document.getElementById("num4").value;
+                var difference = Number(num3) - Number(num4);
+                document.getElementById('answer2').innerHTML="The answer is " + difference;
+            }
+
+               function multiply(){
+                var num5 = document.getElementById("num5").value;
+                var num6 = document.getElementById("num6").value;
+                var product = Number(num5)*Number(num6);
+                document.getElementById('answer3').innerHTML="The answer is " + product;
+            }
+            
+                function divide(){
+                var num7 = document.getElementById("num7").value;
+                var num8 = document.getElementById("num8").value;
+                var quotient = Number(num7)/Number(num8);
+                document.getElementById('answer4').innerHTML="The answer is " + quotient;
+            }
+        </script>
+
+    </div>
+    
+</body>
+</html>
